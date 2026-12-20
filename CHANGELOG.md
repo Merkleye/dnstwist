@@ -1,3 +1,30 @@
+## [1.1.2](https://github.com/Merkleye/dnstwist/compare/v1.1.1...v1.1.2) (2026-12-20)
+
+### Bug Fixes
+
+* **release:** cut a patch release for dependency updates ([#43](https://github.com/Merkleye/dnstwist/issues/43)) ([f702a6c](https://github.com/Merkleye/dnstwist/commit/f702a6ceb50db3561d123c6e9a62a87219666ffa)), references [#42](https://github.com/Merkleye/dnstwist/issues/42)
+
+### Dependencies
+
+* **deps:** lock file maintenance ([#26](https://github.com/Merkleye/dnstwist/issues/26)) ([f69267a](https://github.com/Merkleye/dnstwist/commit/f69267ab78c2ac9ebbb3d18f2ac28a343d8739ea))
+* **deps:** update dependency @semantic-release/github to v12.0.10 ([#28](https://github.com/Merkleye/dnstwist/issues/28)) ([bbedbc8](https://github.com/Merkleye/dnstwist/commit/bbedbc82dbdb5b55afecd4c6bde11e8238d22609))
+* **deps:** update dependency conventional-changelog-conventionalcommits to v10 ([#25](https://github.com/Merkleye/dnstwist/issues/25)) ([f924dba](https://github.com/Merkleye/dnstwist/commit/f924dba7ce25a5539cce39bf7868d4901dbbbc09))
+* **deps:** update dependency fastapi to v0.162.0 ([#30](https://github.com/Merkleye/dnstwist/issues/30)) ([618c769](https://github.com/Merkleye/dnstwist/commit/618c769ed5711c98b22a07510c658ee1679116db))
+* **deps:** update dependency pydantic to v2.14.1 ([#31](https://github.com/Merkleye/dnstwist/issues/31)) ([2b86188](https://github.com/Merkleye/dnstwist/commit/2b861881c23c4bf947fbc4fa08fb979d89cdc47b))
+* **deps:** update dependency uvicorn to v0.53.0 ([#27](https://github.com/Merkleye/dnstwist/issues/27)) ([28c7636](https://github.com/Merkleye/dnstwist/commit/28c76363261a0a06ffd9302502431eedd40fd95c))
+* **deps:** update dependency uvicorn to v0.54.0 ([#32](https://github.com/Merkleye/dnstwist/issues/32)) ([e959a13](https://github.com/Merkleye/dnstwist/commit/e959a13686a193eff39e5af5727b7be274ab0f19))
+* **deps:** upgrade every dependency ahead of the next release ([#42](https://github.com/Merkleye/dnstwist/issues/42)) ([4add0e8](https://github.com/Merkleye/dnstwist/commit/4add0e839da5ba8591e5b41151e08ca47a650142)), references [#33](https://github.com/Merkleye/dnstwist/issues/33)
+
+
+
+## Container Image
+
+- `docker pull ghcr.io/merkleye/dnstwist:v1.1.2` — this exact release
+- `docker pull ghcr.io/merkleye/dnstwist:v1` — newest 1.x
+- `docker pull ghcr.io/merkleye/dnstwist:latest` — newest release
+
+[Package page](https://github.com/merkleye/dnstwist/pkgs/container/dnstwist)
+
 ## [1.1.1](https://github.com/Merkleye/dnstwist/compare/v1.1.0...v1.1.1) (2026-09-08)
 
 ### Bug Fixes
